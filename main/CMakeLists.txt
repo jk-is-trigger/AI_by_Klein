@@ -1,0 +1,29 @@
+idf_component_register(
+                        SRCS 
+                            "main.c"
+                            "./Common/Common_Config.c"
+                            "./Common/Common_Debug.c"
+                            "./Dri/Dri_WIFI.c"
+                            "./Dri/Dri_HTTPClient.c"
+                            "./Dri/Dri_Websocket.c"
+                            "./Inf/Inf_KEY.c"
+                            "./Inf/Inf_LCD.c"
+                            "./Inf/Inf_ES8311.c"
+                            "./Inf/Inf_SR.c"
+                            "./Inf/Inf_Encoder.c"
+                            "./Inf/Inf_Decoder.c"
+                            "./Inf/Inf_IOT.c"
+                            "./Inf/Inf_LedStrip.c"
+                            "./App/App_Application.c"
+                            "./App/App_ActivateXIAOZHI.c"
+                            "./App/App_CommunicationXIAOZHI.c"
+                            "./App/App_Audio.c"
+                            "./App/App_Display.c"
+                            
+                        INCLUDE_DIRS
+                            "."
+                            "./Common"
+                            "./Dri"
+                            "./Inf"
+                            "./App"
+)

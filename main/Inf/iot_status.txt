@@ -1,0 +1,32 @@
+"{\
+\"session_id\": \"c05e23ad\",\
+\"states\":\
+    [\
+        {\
+        \"name\": \"Speaker\",\
+        \"state\":\
+            {\
+            \"mute\": false,\
+            \"volume\": 30\
+            }\
+        },\
+        {\
+        \"name\": \"Led\",\
+        \"state\":\
+            {\
+            \"power\": false,\
+            \"brightness\": 80\
+            }\
+        },\
+        {\
+        \"name\": \"ScreenBacklight\",\
+        \"state\":\
+            {\
+            \"power\": true,\
+            \"brightness\": 50\
+            }\
+        }\
+    ],\
+\"type\": \"iot\",\
+\"update\": true\
+}"

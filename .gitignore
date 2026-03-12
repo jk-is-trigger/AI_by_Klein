@@ -1,0 +1,8 @@
+# 忽略 ESP-IDF 编译生成的临时文件
+build/
+sdkconfig.old
+managed_components/
+
+# 忽略 VS Code 个人本地配置（可选）
+.vscode/
+.clangd

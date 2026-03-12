@@ -1,0 +1,140 @@
+"{\
+\"descriptors\":\
+    [\
+        {\
+        \"description\": \"Speaker\",\
+        \"methods\":\
+            {\
+            \"SetMute\":\
+                {\
+                \"description\": \"Set mute status\",\
+                \"parameters\":\
+                    {\
+                    \"mute\":\
+                        {\
+                        \"description\": \"Mute status\",\
+                        \"type\": \"boolean\"\
+                        }\
+                    }\
+                },\
+            \"SetVolume\":\
+                {\
+                \"description\": \"Set volume level\",\
+                \"parameters\":\
+                    {\
+                    \"volume\":\
+                        {\
+                        \"description\": \"Volume level[0-100]\",\
+                        \"type\": \"number\"\
+                        }\
+                    }\
+                }\
+            },\
+        \"name\": \"Speaker\",\
+        \"properties\":\
+            {\
+            \"mute\":\
+                {\
+                \"description\": \"Mute status\",\
+                \"type\": \"boolean\"\
+                },\
+            \"volume\":\
+                {\
+                \"description\": \"Volume level[0-100]\",\
+                \"type\": \"number\"\
+                }\
+            }\
+        },\
+        {\
+        \"description\": \"Led Light\",\
+        \"methods\":\
+            {\
+            \"SetPower\":\
+                {\
+                \"description\": \"Set power status (on/off)\",\
+                \"parameters\":\
+                    {\
+                    \"power\":\
+                        {\
+                        \"description\": \"Power status: true for ON, false for OFF\",\
+                        \"type\": \"boolean\"\
+                        }\
+                    }\
+                },\
+            \"SetBrightness\":\
+                {\
+                \"description\": \"Set brightness level\",\
+                \"parameters\":\
+                    {\
+                    \"brightness\":\
+                        {\
+                        \"description\": \"Brightness level[0-100]\",\
+                        \"type\": \"number\"\
+                        }\
+                    }\
+                }\
+            },\
+        \"name\": \"Led\",\
+        \"properties\":\
+            {\
+            \"power\":\
+                {\
+                \"description\": \"Current power status\",\
+                \"type\": \"boolean\"\
+                },\
+            \"brightness\":\
+                {\
+                \"description\": \"Current brightness level[0-100]\",\
+                \"type\": \"number\"\
+                }\
+            }\
+        },\
+        {\
+        \"description\": \"Screen Backlight\",\
+        \"methods\":\
+            {\
+            \"SetPower\":\
+                {\
+                \"description\": \"Set backlight power status\",\
+                \"parameters\":\
+                    {\
+                    \"power\":\
+                        {\
+                        \"description\": \"Power status: true for ON, false for OFF\",\
+                        \"type\": \"boolean\"\
+                        }\
+                    }\
+                },\
+            \"SetBrightness\":\
+                {\
+                \"description\": \"Set backlight brightness level\",\
+                \"parameters\":\
+                    {\
+                    \"brightness\":\
+                        {\
+                        \"description\": \"Brightness level[0-100]\",\
+                        \"type\": \"number\"\
+                        }\
+                    }\
+                }\
+            },\
+        \"name\": \"ScreenBacklight\",\
+        \"properties\":\
+            {\
+            \"power\":\
+                {\
+                \"description\": \"Current backlight power status\",\
+                \"type\": \"boolean\"\
+                },\
+            \"brightness\":\
+                {\
+                \"description\": \"Current backlight brightness level[0-100]\",\
+                \"type\": \"number\"\
+                }\
+            }\
+        }\
+    ],\
+\"session_id\": \"c05e23ad\",\
+\"type\": \"iot\",\
+\"update\": true\
+}"
